@@ -1,0 +1,25 @@
+:root{--portada-cafe:#392519;--portada-cafe-profundo:#2d1f17;--portada-miel:#e6c797;--portada-arena:#ecdecc;--portada-papel:#fbf6ed;--portada-cuero:#795036}
+.portada{background:var(--portada-cafe);color:var(--portada-papel);border-block:1px solid var(--portada-cafe-profundo)}
+.portada-grid,.portada-carta-grid,.portada-historia-grid,.portada-visita-grid{display:grid;grid-template-columns:1fr 1.04fr;gap:clamp(2rem,6vw,5.25rem);align-items:center}
+.portada-grid{padding:clamp(1.95rem,5vw,4.8rem) 0}
+.portada-texto{max-width:48ch}.portada .eyebrow,.portada-visita .eyebrow{color:var(--portada-miel)}
+.portada .eyebrow span{color:inherit}.portada h1{font-size:clamp(3.35rem,9vw,7.15rem);line-height:.96;letter-spacing:-.06em;margin-bottom:.75rem}
+.portada h1 em,.portada-visita h2 em{color:var(--portada-miel)}
+.portada-lede{font:700 clamp(1.45rem,3.3vw,2.1rem)/1.14 Georgia,serif;margin:0 0 .75rem;max-width:21ch}
+.portada-texto>p:not(.eyebrow):not(.portada-lede){color:#e9d8c3}
+.btn.portada-btn,.btn.portada-sec{border-radius:3px}.btn.portada-btn{background:var(--portada-miel);color:var(--portada-cafe-profundo);border-color:var(--portada-miel)}.btn.portada-btn span{margin-left:.5rem}.btn.portada-sec{border-color:#bfa58a;color:var(--portada-papel);background:transparent}
+.portada .btn:focus-visible,.portada-visita a:focus-visible{outline-color:var(--portada-miel)}
+.portada-foto img,.portada-mesa img,.portada-historia figure img{width:100%;display:block;object-fit:cover;border-radius:4px}
+.portada-foto img{aspect-ratio:4/3;max-height:430px;object-position:center 55%;border:5px solid #e8d4b8}
+.portada-foto figcaption,.portada-mesa figcaption,.portada-historia figcaption{font-size:.77rem;line-height:1.45;margin-top:.5rem}.portada-foto figcaption{color:#e3c9b0}
+.portada-franja{background:var(--portada-arena);border-bottom:1px solid #cbb59a;color:#553b2b}
+.portada-franja .wrap{display:flex;justify-content:center;align-items:center;gap:clamp(.3rem,2.35vw,1.65rem);padding:.8rem 0;font-weight:800;font-size:clamp(.59rem,1.3vw,.8rem);letter-spacing:.075em;text-align:center}.portada-franja i{font-style:normal;color:var(--portada-cuero)}
+.portada-bloque{padding:clamp(2.35rem,6vw,5rem) 0}
+.portada-bloque h2,#resenas h2{font-size:clamp(2.45rem,5vw,4.2rem);line-height:1;letter-spacing:-.045em;margin-bottom:.8rem}
+.portada-bloque h2 em,#resenas h2 em{color:var(--portada-cuero)}
+.portada-carta{background:#fffaf1}.portada-carta-grid p,.portada-historia-grid p{max-width:47ch;color:#5d4a3b}.portada-carta-grid .eyebrow,.portada-historia-grid .eyebrow{color:var(--portada-cuero)}
+.portada-platos{list-style:none;padding:0;margin:1.25rem 0 .5rem;border-top:1px solid var(--line);max-width:42rem}.portada-platos li{border-bottom:1px solid var(--line)}.portada-platos a{display:flex;justify-content:space-between;align-items:baseline;gap:.45rem 1rem;padding:.65rem .1rem;text-decoration:none}.portada-platos a:hover strong{text-decoration:underline;text-underline-offset:.2em}.portada-platos strong{font:700 1.08rem/1.2 Georgia,serif}.portada-platos span{font-size:.78rem;color:#6b5039;text-align:right}
+.portada-mesa img{aspect-ratio:8/5;object-position:center 48%;border:1px solid #cdb695}
+.portada-historia{background:var(--portada-arena);border-block:1px solid var(--line)}.portada-historia figure img{aspect-ratio:5/3;object-position:center;border:4px solid #fbf4e9}
+.portada-visita{background:var(--portada-cafe-profundo);color:var(--portada-papel)}.portada-visita h2 em{color:var(--portada-miel)}.portada-visita address{font-style:normal;font-size:1.03rem;color:#eadac8}.portada-telefono{display:inline-block;margin-top:.55rem;color:var(--portada-papel);text-underline-offset:.25em}.portada-visita .portada-bloque{padding:clamp(2rem,5vw,4rem) 0}
+@media(max-width:760px){.portada-grid,.portada-carta-grid,.portada-historia-grid,.portada-visita-grid{grid-template-columns:1fr;gap:1.4rem}.portada-grid{padding:1.65rem 0 1.75rem}.portada-foto img{aspect-ratio:4/3;max-height:310px}.portada-historia-grid figure{grid-row:2}.portada h1{margin-bottom:.55rem}.portada-bloque h2,#resenas h2{margin-bottom:.55rem}}
